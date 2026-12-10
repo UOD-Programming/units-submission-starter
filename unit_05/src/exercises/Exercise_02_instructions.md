@@ -2,7 +2,7 @@
 
 The formula for converting a temperature from Fahrenheit to Celsius is: 
 
-``c = (5/9)*(f – 32)`` 
+``c = (5/9)*(f - 32)`` 
 
 and Celsius to Fahrenheit
 
