@@ -34,7 +34,7 @@ Write a function that:
 * Convert Fahrenheit to Celsius. The Fahrenheit temperature is passed as a parameter and it returns the corresponding Celsius temperature.
 * Raises a ValueError if the input for Celsius is below absolute zero, -273.15°C. You can use the following to raise the appropriate value error.
   * `raise ValueError("Temperature below absolute zero is invalid for Celsius.")`
-* Return ``None`` if the input for Fahrenheit is below absolute zero, -459.67°F. You can use the following to raise the appropriate value error.
+* Return a ValueError if the input for Fahrenheit is below absolute zero, -459.67°F. You can use the following to raise the appropriate value error.
   * `raise ValueError("Temperature below absolute zero is invalid for Fahrenheit.")`
 
 This should be done with a keword argument ``Fahrenheit`` 
